@@ -1,0 +1,24 @@
+CARPETA DE IMÁGENES — ENTREVERO
+=================================
+
+Poné acá tus dos imágenes para el widget de Antes/Después de K-Beauty:
+
+1. skincare-before.jpg   -> foto "antes" (piel opaca / sin rutina)
+2. skincare-after.jpg    -> foto "después" (piel con glow / rutina completa)
+
+RECOMENDACIONES:
+- Mismo encuadre y misma pose en ambas fotos (o lo más parecido posible),
+  para que el efecto de "arrastrar y comparar" se vea prolijo.
+- Tamaño recomendado: 800x1000px (relación 4:5), formato JPG o WEBP.
+- Peso ideal: menos de 300kb cada una (comprimí en squoosh.app si hace falta,
+  así el sitio carga rápido).
+- Si las generás con IA (Bing Image Creator, Adobe Firefly, Leonardo.ai):
+  pedí explícitamente "portrait photo, same woman, same pose and framing,
+  before/after skincare routine, dull skin vs glowing hydrated skin".
+- Nombrá los archivos EXACTAMENTE así (en minúsculas):
+  skincare-before.jpg
+  skincare-after.jpg
+
+El código ya está armado para leer estos dos archivos desde
+/assets/img/. Ni bien los subas acá, el widget de Antes/Después
+los va a mostrar automáticamente — no hay que tocar más nada.

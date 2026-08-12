@@ -1,0 +1,9 @@
+{
+  "name": "entrevero-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sitio y funciones serverless de Entrevero (tienda multirubro)",
+  "dependencies": {
+    "pg": "^8.12.0"
+  }
+}
